@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">986121293717</string>
+    <string name="google_api_key" translatable="false">AIzaSyDxdRSxFTITo1IBz5BsJ5pVRV29EKiBuoU</string>
+    <string name="google_app_id" translatable="false">1:986121293717:android:be31037ba710be67a7709c</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDxdRSxFTITo1IBz5BsJ5pVRV29EKiBuoU</string>
+    <string name="google_storage_bucket" translatable="false">vidyavahini-322e9.firebasestorage.app</string>
+    <string name="project_id" translatable="false">vidyavahini-322e9</string>
+</resources>

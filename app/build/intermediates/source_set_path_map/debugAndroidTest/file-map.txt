@@ -1,0 +1,4 @@
+com.vidyavahini.app.test.app-androidTest-0 C:\Users\lohit\Downloads\VidyaVahini_Project101\VidyaVahini\app\build\generated\res\resValues\androidTest\debug
+com.vidyavahini.app.test.app-mergeDebugAndroidTestResources-1 C:\Users\lohit\Downloads\VidyaVahini_Project101\VidyaVahini\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.vidyavahini.app.test.app-mergeDebugAndroidTestResources-2 C:\Users\lohit\Downloads\VidyaVahini_Project101\VidyaVahini\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.vidyavahini.app.test.app-merged_res-3 C:\Users\lohit\Downloads\VidyaVahini_Project101\VidyaVahini\app\build\intermediates\merged_res\debugAndroidTest
